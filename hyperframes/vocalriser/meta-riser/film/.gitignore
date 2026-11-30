@@ -1,0 +1,5 @@
+.hyperframes/
+node_modules/
+assets/fonts/NotoColorEmoji.ttf
+out/bf-raw.mp4
+out/raw.mp4

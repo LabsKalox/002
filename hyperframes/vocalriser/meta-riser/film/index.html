@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Mont"; src: url("assets/fonts/montserrat-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; background: #000; font-family: "Mont", sans-serif; }
+      .full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; transform-origin: 50% 40%; }
+      .uiscene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: radial-gradient(ellipse at 50% 35%, #0f2a0f 0, #050805 55%, #000 100%); }
+      .view { position: absolute; left: 65px; top: 300px; width: 950px; height: 750px; overflow: hidden; border-radius: 26px; background: #080b08;
+               box-shadow: 0 0 0 3px rgba(80,240,40,.55), 0 0 60px rgba(80,240,40,.28), 0 30px 80px rgba(0,0,0,.8); }
+      .stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+      .stage img { position: absolute; left: 0; top: 0; display: block; }
+      .tint { position: absolute; background: rgba(6,10,6,.82); transform-origin: 100% 50%; }
+      .ring { position: absolute; border-radius: 50%; box-shadow: 0 0 60px 10px rgba(80,240,40,.45), inset 0 0 50px rgba(80,240,40,.35); opacity: 0; transform-origin: 50% 50%; }
+      .ringsm { position: absolute; border-radius: 50%; border: 5px solid #5cf52a; box-shadow: 0 0 30px rgba(80,240,40,.7); opacity: 0; }
+      .box { position: absolute; border: 4px solid #5cf52a; border-radius: 14px; box-shadow: 0 0 26px rgba(80,240,40,.7); opacity: 0; }
+      .playhead { position: absolute; width: 5px; background: #eaffde; box-shadow: 0 0 18px #5cf52a, 0 0 36px rgba(80,240,40,.8); opacity: 0; }
+      .cap { position: absolute; left: 65px; right: 65px; top: 1085px; text-align: center; z-index: 30; }
+      .cap .in { display: inline-block; color: #fff; font-weight: 900; font-size: 64px; line-height: 1.08; paint-order: stroke fill; -webkit-text-stroke: 14px #000; text-shadow: 0 8px 20px rgba(0,0,0,.75); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="21.527" data-width="1080" data-height="1920">
+      <div id="s1" class="clip uiscene" data-start="0.000" data-duration="0.950" data-track-index="0">
+        <div class="view"><div class="stage" style="width:1240px;height:1260px"><img src="assets/ui/plugin-main.png" alt="Interface do Vocal Riser" style="width:1240px;height:1260px" /><div class="tint" style="left:312px;top:205px;width:620px;height:175px"></div><div class="ring" style="left:340px;top:435px;width:560px;height:560px"></div><div class="box bars4" style="left:640px;top:978px;width:140px;height:46px"></div><div class="box arrow" style="left:722px;top:14px;width:72px;height:60px"></div></div></div>
+      </div>
+      <video id="s2" class="clip full" src="assets/raw/v2.mp4" data-start="0.950" data-duration="1.050" data-media-start="0.000" data-track-index="0" muted playsinline></video>
+      <div id="s3" class="clip uiscene" data-start="2.000" data-duration="1.400" data-track-index="0">
+        <div class="view"><div class="stage" style="width:1912px;height:2000px"><img src="assets/ui/plugin-select.png" alt="Interface do Vocal Riser" style="width:1912px;height:2000px" /><div class="playhead" style="left:860px;top:350px;height:285px"></div><div class="box arrow" style="left:1100px;top:78px;width:120px;height:88px"></div><div class="box preset" style="left:528px;top:72px;width:462px;height:98px"></div></div></div>
+      </div>
+      <video id="s4" class="clip full" src="assets/raw/v1.mp4" data-start="3.400" data-duration="1.200" data-media-start="0.200" data-track-index="0" muted playsinline></video>
+      <div id="s5" class="clip uiscene" data-start="4.600" data-duration="1.336" data-track-index="0">
+        <div class="view"><div class="stage" style="width:1240px;height:1260px"><img src="assets/ui/plugin-main.png" alt="Interface do Vocal Riser" style="width:1240px;height:1260px" /><div class="tint" style="left:312px;top:205px;width:620px;height:175px"></div><div class="ring" style="left:340px;top:435px;width:560px;height:560px"></div><div class="box bars4" style="left:640px;top:978px;width:140px;height:46px"></div><div class="box arrow" style="left:722px;top:14px;width:72px;height:60px"></div></div></div>
+      </div>
+      <div id="s6" class="clip uiscene" data-start="5.936" data-duration="1.933" data-track-index="0">
+        <div class="view"><div class="stage" style="width:1240px;height:1260px"><img src="assets/ui/plugin-main.png" alt="Interface do Vocal Riser" style="width:1240px;height:1260px" /><div class="tint" style="left:312px;top:205px;width:620px;height:175px"></div><div class="ring" style="left:340px;top:435px;width:560px;height:560px"></div><div class="box bars4" style="left:640px;top:978px;width:140px;height:46px"></div><div class="box arrow" style="left:722px;top:14px;width:72px;height:60px"></div></div></div>
+      </div>
+      <video id="s7" class="clip full" src="assets/raw/v3.mp4" data-start="7.869" data-duration="1.431" data-media-start="2.150" data-track-index="0" muted playsinline></video>
+      <div id="s8" class="clip uiscene" data-start="9.300" data-duration="1.000" data-track-index="0">
+        <div class="view"><div class="stage" style="width:1912px;height:2000px"><img src="assets/ui/plugin-select.png" alt="Interface do Vocal Riser" style="width:1912px;height:2000px" /><div class="playhead" style="left:860px;top:350px;height:285px"></div><div class="box arrow" style="left:1100px;top:78px;width:120px;height:88px"></div><div class="box preset" style="left:528px;top:72px;width:462px;height:98px"></div></div></div>
+      </div>
+      <div id="s9" class="clip uiscene" data-start="10.300" data-duration="1.300" data-track-index="0">
+        <div class="view"><div class="stage" style="width:1240px;height:1260px"><img src="assets/ui/plugin-main.png" alt="Interface do Vocal Riser" style="width:1240px;height:1260px" /><div class="tint" style="left:312px;top:205px;width:620px;height:175px"></div><div class="ring" style="left:340px;top:435px;width:560px;height:560px"></div><div class="box bars4" style="left:640px;top:978px;width:140px;height:46px"></div><div class="box arrow" style="left:722px;top:14px;width:72px;height:60px"></div></div></div>
+      </div>
+      <div id="s10" class="clip uiscene" data-start="11.600" data-duration="1.400" data-track-index="0">
+        <div class="view"><div class="stage" style="width:1968px;height:2000px"><img src="assets/ui/plugin-source.png" alt="Interface do Vocal Riser" style="width:1968px;height:2000px" /><div class="ringsm" style="left:1238px;top:1238px;width:190px;height:190px"></div><div class="ringsm b2" style="left:1590px;top:1238px;width:190px;height:190px"></div><div class="box host" style="left:925px;top:1035px;width:350px;height:80px"></div></div></div>
+      </div>
+      <video id="s11" class="clip full" src="assets/raw/v2.mp4" data-start="13.000" data-duration="1.900" data-media-start="3.600" data-track-index="0" muted playsinline></video>
+      <video id="s12" class="clip full" src="assets/raw/v3.mp4" data-start="14.900" data-duration="2.000" data-media-start="3.400" data-track-index="0" muted playsinline></video>
+      <div id="s13" class="clip uiscene" data-start="16.900" data-duration="4.627" data-track-index="0">
+        <div class="view"><div class="stage" style="width:1240px;height:1260px"><img src="assets/ui/plugin-main.png" alt="Interface do Vocal Riser" style="width:1240px;height:1260px" /><div class="tint" style="left:312px;top:205px;width:620px;height:175px"></div><div class="ring" style="left:340px;top:435px;width:560px;height:560px"></div><div class="box bars4" style="left:640px;top:978px;width:140px;height:46px"></div><div class="box arrow" style="left:722px;top:14px;width:72px;height:60px"></div></div></div>
+      </div>
+      <audio id="vo-a" class="clip" src="assets/voice/vo-a.wav" data-start="0.000" data-duration="7.136" data-media-start="0.000" data-track-index="1" data-volume="1.0"></audio>
+      <audio id="vo-b" class="clip" src="assets/voice/vo-b.wav" data-start="8.600" data-duration="12.524" data-media-start="0.000" data-track-index="2" data-volume="1.0"></audio>
+      <audio id="hit0" class="clip" src="assets/sfx/hit.wav" data-start="0.000" data-duration="0.700" data-media-start="0.000" data-track-index="3" data-volume="0.45"></audio>
+      <audio id="beat-seco" class="clip" src="assets/audio/beat.wav" data-start="0.000" data-duration="1.967" data-media-start="0.000" data-track-index="4" data-volume="0.42"></audio>
+      <audio id="beat-build" class="clip" src="assets/audio/beat-muffled.wav" data-start="1.967" data-duration="5.902" data-media-start="1.967" data-track-index="1" data-volume="0.16"></audio>
+      <audio id="riser" class="clip" src="assets/audio/riser.mp3" data-start="5.936" data-duration="1.933" data-media-start="0.000" data-track-index="2" data-volume="0.95"></audio>
+      <audio id="hit1" class="clip" src="assets/sfx/hit.wav" data-start="7.869" data-duration="0.700" data-media-start="0.000" data-track-index="3" data-volume="0.55"></audio>
+      <audio id="beat-drop" class="clip" src="assets/audio/beat.wav" data-start="7.869" data-duration="0.731" data-media-start="7.869" data-track-index="4" data-volume="0.5"></audio>
+      <audio id="beat-bed" class="clip" src="assets/audio/beat.wav" data-start="8.600" data-duration="12.927" data-media-start="8.600" data-track-index="1" data-volume="0.1" data-fade-out="0.6"></audio>
+      <audio id="clk1" class="clip" src="assets/sfx/click.wav" data-start="2.450" data-duration="0.070" data-media-start="0.000" data-track-index="2" data-volume="0.25"></audio>
+      <audio id="clk2" class="clip" src="assets/sfx/click.wav" data-start="9.450" data-duration="0.070" data-media-start="0.000" data-track-index="3" data-volume="0.2"></audio>
+      <audio id="clk3" class="clip" src="assets/sfx/click.wav" data-start="9.850" data-duration="0.070" data-media-start="0.000" data-track-index="4" data-volume="0.2"></audio>
+      <div id="c0" class="clip cap" data-start="0.000" data-duration="2.200" data-track-index="7"><span class="in">PLUGIN:<br>SEU VOCAL ENTRA SECO?</span></div>
+      <div id="c1" class="clip cap" data-start="2.273" data-duration="1.818" data-track-index="7"><span class="in">VOCAL RISER<br>VST3 · AU</span></div>
+      <div id="c2" class="clip cap" data-start="4.091" data-duration="2.695" data-track-index="7"><span class="in">SUBIDA DO VOCAL<br>ATÉ O DROP</span></div>
+      <div id="c3" class="clip cap" data-start="8.645" data-duration="1.655" data-track-index="7"><span class="in">10 PRESETS PRONTOS</span></div>
+      <div id="c4" class="clip cap" data-start="10.300" data-duration="3.027" data-track-index="7"><span class="in">SUBIDA DE 1 A 4<br>COMPASSOS</span></div>
+      <div id="c5" class="clip cap" data-start="13.327" data-duration="1.864" data-track-index="7"><span class="in">VOCAL RISER BY KALOX</span></div>
+      <div id="c6" class="clip cap" data-start="15.191" data-duration="2.182" data-track-index="7"><span class="in">+20 PRODUTORES<br>JÁ COMPRARAM</span></div>
+      <div id="c7" class="clip cap" data-start="17.373" data-duration="1.300" data-track-index="7"><span class="in">R$ 15,90 NO PIX</span></div>
+      <div id="c8" class="clip cap" data-start="18.673" data-duration="1.300" data-track-index="7"><span class="in">MAC E WINDOWS<br>VST3 · AU</span></div>
+      <div id="c9" class="clip cap" data-start="19.973" data-duration="1.554" data-track-index="7"><span class="in">TOCA EM SAIBA MAIS</span></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s2", { scale: 1.0 }, { scale: 1.06, duration: 1.050, ease: "none", immediateRender: false }, 0.950);
+      tl.fromTo("#s4", { scale: 1.0 }, { scale: 1.06, duration: 1.200, ease: "none", immediateRender: false }, 3.400);
+      tl.fromTo("#s7", { scale: 1.0 }, { scale: 1.06, duration: 1.431, ease: "none", immediateRender: false }, 7.869);
+      tl.fromTo("#s11", { scale: 1.0 }, { scale: 1.06, duration: 1.900, ease: "none", immediateRender: false }, 13.000);
+      tl.fromTo("#s12", { scale: 1.0 }, { scale: 1.06, duration: 2.000, ease: "none", immediateRender: false }, 14.900);
+      tl.set("#s1 .stage", { x: 90.6, y: 27.8, scale: 0.62 }, 0.000);
+      tl.to("#s1 .stage", { x: -176.0, y: 28.5, scale: 1.05, duration: 0.950, ease: "power2.out" }, 0.000);
+      tl.set("#s1 .tint", { opacity: 1, x: 0 }, 0);
+      tl.set("#s3 .stage", { x: -361.0, y: 256.2, scale: 0.95 }, 2.000);
+      tl.to("#s3 .stage", { x: -119.0, y: 65.0, scale: 0.62, duration: 0.600, ease: "power1.inOut" }, 2.750);
+      tl.fromTo("#s3 .arrow", { opacity: 0 }, { opacity: 1, duration: 0.08, immediateRender: false }, 2.45).to("#s3 .arrow", { opacity: 0, duration: 0.25 }, 2.7);
+      tl.fromTo("#s3 .preset", { opacity: 0 }, { opacity: 1, duration: 0.15, immediateRender: false }, 2.5).to("#s3 .preset", { opacity: 0, duration: 0.3 }, 2.95);
+      tl.fromTo("#s3 .playhead", { x: 0, opacity: 0 }, { x: 730, opacity: 1, duration: 0.95, ease: "none", immediateRender: false }, 2.45);
+      tl.set("#s5 .stage", { x: -114.0, y: -290.0, scale: 0.95 }, 4.600);
+      tl.to("#s5 .stage", { x: -219.4, y: -476.2, scale: 1.12, duration: 1.336, ease: "none" }, 4.600);
+      tl.fromTo("#s5 .ring", { opacity: 0.2, scale: 0.97 }, { opacity: 1, scale: 1.02, duration: 0.35, repeat: 3, yoyo: true, ease: "sine.inOut", immediateRender: false }, 4.6);
+      tl.fromTo("#s5 .bars4", { opacity: 0 }, { opacity: 1, duration: 0.15, immediateRender: false }, 4.95);
+      tl.set("#s5 .tint", { opacity: 0 }, 4.6);
+      tl.set("#s6 .stage", { x: -245.0, y: 15.0, scale: 1.2 }, 5.936);
+      tl.to("#s6 .stage", { x: -433.8, y: -43.9, scale: 1.42, duration: 1.933, ease: "power1.in" }, 5.936);
+      tl.fromTo("#s6 .tint", { opacity: 1, x: 0, scaleX: 1 }, { x: 620, scaleX: 0, duration: 1.933, ease: "power1.in", immediateRender: false }, 5.936);
+      tl.set("#s8 .stage", { x: -361.0, y: 256.2, scale: 0.95 }, 9.300);
+      tl.to("#s8 .stage", { x: -443.0, y: 232.2, scale: 1.02, duration: 1.000, ease: "none" }, 9.300);
+      tl.fromTo("#s8 .arrow", { opacity: 0 }, { opacity: 1, duration: 0.08, immediateRender: false }, 9.45).to("#s8 .arrow", { opacity: 0, duration: 0.2 }, 9.62);
+      tl.fromTo("#s8 .arrow", { opacity: 0 }, { opacity: 1, duration: 0.08, immediateRender: false }, 9.85).to("#s8 .arrow", { opacity: 0, duration: 0.2 }, 10.02);
+      tl.set("#s8 .playhead", { opacity: 0 }, 9.3);
+      tl.set("#s9 .stage", { x: -238.0, y: -637.0, scale: 1.15 }, 10.300);
+      tl.to("#s9 .stage", { x: -114.0, y: -442.0, scale: 0.95, duration: 1.300, ease: "power1.out" }, 10.300);
+      tl.set("#s9 .tint", { opacity: 0 }, 10.3);
+      tl.fromTo("#s9 .bars4", { opacity: 0.2 }, { opacity: 1, duration: 0.3, repeat: 3, yoyo: true, immediateRender: false }, 10.35);
+      tl.fromTo("#s9 .ring", { opacity: 0.3 }, { opacity: 1, duration: 0.4, repeat: 2, yoyo: true, immediateRender: false }, 10.35);
+      tl.set("#s10 .stage", { x: -238.0, y: -356.6, scale: 0.62 }, 11.600);
+      tl.to("#s10 .stage", { x: -425.0, y: -532.2, scale: 0.72, duration: 1.400, ease: "none" }, 11.600);
+      tl.fromTo("#s10 .ringsm", { opacity: 0 }, { opacity: 1, duration: 0.3, stagger: 0.25, immediateRender: false }, 11.8);
+      tl.fromTo("#s10 .host", { opacity: 0 }, { opacity: 1, duration: 0.25, immediateRender: false }, 11.65);
+      tl.set("#s13 .stage", { x: 109.2, y: 3.3, scale: 0.59 }, 16.900);
+      tl.to("#s13 .stage", { x: 65.8, y: -21.0, scale: 0.66, duration: 4.627, ease: "none" }, 16.900);
+      tl.set("#s13 .tint", { opacity: 0 }, 16.9);
+      tl.fromTo("#s13 .ring", { opacity: 0.25 }, { opacity: 0.9, duration: 0.6, repeat: 5, yoyo: true, ease: "sine.inOut", immediateRender: false }, 16.9);
+      tl.fromTo("#c0 .in", { scale: 0.6, opacity: 0, y: 20 }, { scale: 1, opacity: 1, y: 0, duration: 0.16, ease: "back.out(2.2)", immediateRender: false }, 0.000);
+      tl.fromTo("#c1 .in", { scale: 0.6, opacity: 0, y: 20 }, { scale: 1, opacity: 1, y: 0, duration: 0.16, ease: "back.out(2.2)", immediateRender: false }, 2.273);
+      tl.fromTo("#c2 .in", { scale: 0.6, opacity: 0, y: 20 }, { scale: 1, opacity: 1, y: 0, duration: 0.16, ease: "back.out(2.2)", immediateRender: false }, 4.091);
+      tl.fromTo("#c3 .in", { scale: 0.6, opacity: 0, y: 20 }, { scale: 1, opacity: 1, y: 0, duration: 0.16, ease: "back.out(2.2)", immediateRender: false }, 8.645);
+      tl.fromTo("#c4 .in", { scale: 0.6, opacity: 0, y: 20 }, { scale: 1, opacity: 1, y: 0, duration: 0.16, ease: "back.out(2.2)", immediateRender: false }, 10.300);
+      tl.fromTo("#c5 .in", { scale: 0.6, opacity: 0, y: 20 }, { scale: 1, opacity: 1, y: 0, duration: 0.16, ease: "back.out(2.2)", immediateRender: false }, 13.327);
+      tl.fromTo("#c6 .in", { scale: 0.6, opacity: 0, y: 20 }, { scale: 1, opacity: 1, y: 0, duration: 0.16, ease: "back.out(2.2)", immediateRender: false }, 15.191);
+      tl.fromTo("#c7 .in", { scale: 0.6, opacity: 0, y: 20 }, { scale: 1, opacity: 1, y: 0, duration: 0.16, ease: "back.out(2.2)", immediateRender: false }, 17.373);
+      tl.fromTo("#c8 .in", { scale: 0.6, opacity: 0, y: 20 }, { scale: 1, opacity: 1, y: 0, duration: 0.16, ease: "back.out(2.2)", immediateRender: false }, 18.673);
+      tl.fromTo("#c9 .in", { scale: 0.6, opacity: 0, y: 20 }, { scale: 1, opacity: 1, y: 0, duration: 0.16, ease: "back.out(2.2)", immediateRender: false }, 19.973);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
