@@ -8,7 +8,7 @@ Logic Pro · 10 presets (ex.: Afro House Vocal Rise, Deep Afro Atmosphere, Minim
 - **Gancho:** o vídeo abre direto na tela REAL do plugin com o vocal seco batendo no drop. Assim fica claro nos 2 primeiros
   segundos que é um plugin, e a dor (vocal seco) é ouvida, não só lida.
 - **Ritmo:** troquei os blocos de 3 a 7 s por cortes de 1,0 a 1,4 s. A subida (riser) vira a "trilha" que segura o corte até o drop.
-- **Drop:** cai num corte seco para a pista reagindo, que é o momento de maior energia. Ele acontece em 8,0 s, antes do A/B.
+- **Drop:** cai num corte seco para o produtor explodindo no estúdio, que é o momento de maior energia. Ele acontece em 8,0 s, antes do A/B. Tudo é gravado no estúdio, sem pista de festa.
 - **A/B:** usa o mesmo trecho e o mesmo volume, com dois pares de 1,2 s. Vem depois do drop, quando a pessoa já sabe o que procurar.
 - **Fecho:** nome, prova social, preço e compatibilidade, cada um em uma tela de até 6 palavras.
 - **"1 clique" e "na hora":** não estão nos fatos, por isso não aparecem no texto.
@@ -17,7 +17,6 @@ Logic Pro · 10 presets (ex.: Afro House Vocal Rise, Deep Afro Atmosphere, Minim
 - **Preço:** os anúncios anteriores do Vocal Riser mostravam R$ 9,99. Se os dois forem rodar juntos, alinhe o preço, para não gerar
   comentário de "qual é o preço?" nem reprova por informação conflitante.
 - **"+20 produtores já compraram":** só use enquanto for verdade e tiver como provar (pedidos no Pix). A Meta pode pedir.
-- **Pista reagindo [VEO]:** é cena de clima. Não escreva nada que dê a entender que é um evento real ou o seu público.
 - **Teste de verdade:** o bloco que mais decide o resultado é o 0–3,4 s. Teste os 3 ganchos (seção E) com o mesmo corpo e o mesmo
   público, e corte quem ficar abaixo do melhor em retenção de 3 s depois de ~1.000 impressões cada.
 
@@ -37,13 +36,13 @@ Marcadores no COM.wav: **R0** = início da subida (3 compassos antes do drop); *
 | 4,6–5,8 | **[VEO] V2** — close do cone da caixa de som vibrando, luz âmbar | COM.wav: subida | (sem texto) |
 | 5,8–7,0 | **[VEO] V3** — mão sobe o fader do teclado MIDI | COM.wav: subida | ESCUTA ATÉ O DROP |
 | 7,0–8,0 | **[GRAVAÇÃO REAL] R4** — plugin tocando (medidor/forma subindo), zoom lento 100→115% | COM.wav: topo da subida | (sem texto) |
-| 8,0–9,4 | **[VEO] V4** — pista: braços sobem no drop, luzes | COM.wav: **D** (corte exato no drop) | (sem texto) |
+| 8,0–9,4 | **[VEO] V4** — estúdio: produtor explode no drop (mãos pra cima, cabeça batendo) | COM.wav: **D** (corte exato no drop) | (sem texto) |
 | 9,4–10,6 | **[VEO] V5** — produtor tira um lado do fone, balança a cabeça | COM.wav: drop | COM O VOCAL RISER |
 | 10,6–12,0 | **[VEO] V2b** — caixa de som, outro ângulo | COM.wav: drop | (sem texto) |
 | 12,0–13,2 | **[GRAVAÇÃO REAL] R5** — plugin em bypass (desligado) | SECO.wav: D−0,6 → D+0,6 | SEM |
 | 13,2–14,4 | **[GRAVAÇÃO REAL] R5** — plugin ligado | COM.wav: D−0,6 → D+0,6 | COM |
 | 14,4–15,6 | **[GRAVAÇÃO REAL] R5** — bypass de novo | SECO.wav: mesmo trecho | SEM |
-| 15,6–16,8 | **[VEO] V4b** — pista, outro ângulo | COM.wav: mesmo trecho | COM |
+| 15,6–16,8 | **[VEO] V4b** — estúdio, plano aberto: produtor de pé dançando o drop | COM.wav: mesmo trecho | COM |
 | 16,8–18,0 | **[GRAVAÇÃO REAL] R6** — plugin inteiro, limpo, sem cursor | COM.wav: drop continua | VOCAL RISER BY KALOX |
 | 18,0–19,2 | R6 (zoom lento) | COM.wav: drop | +20 PRODUTORES JÁ COMPRARAM |
 | 19,2–20,4 | R6 + cartão de preço (edição) | COM.wav: drop | R$ 15,90 NO PIX |
@@ -75,14 +74,14 @@ Vertical 9:16, 8 seconds, cinematic realistic style. Low-angle side view of a pa
 Vertical 9:16, 8 seconds, cinematic realistic style. Close-up top-down shot of a hand in a black long sleeve slowly pushing a fader and turning a knob on an unbranded MIDI keyboard controller in a dark home studio, fingers then resting on the keys. Camera: slow overhead slide following the hand, shallow depth of field. Lighting: purple LED glow reflecting on the keys, warm amber side light, dark background. No text, no logos, no brand names, no labels on the controller, no computer screen UI. Audio: soft room ambience only, no music.
 ```
 
-**V4 — Pista no drop**
+**V4 — Drop no estúdio (produtor explode)**
 ```
-Vertical 9:16, 8 seconds, cinematic realistic style. A packed dark club dance floor seen from slightly above the crowd. For the first two seconds the crowd sways slowly in anticipation, then everyone throws their hands up and jumps at the same moment as the beat drops; light beams and haze sweep across the room. Camera: handheld, slight upward tilt at the moment of the jump. Lighting: purple and amber beams, strobes avoided, dark ceiling with haze. Ordinary anonymous people, no recognizable faces in focus, no famous people. No text, no logos, no signs, no screens, no brand names. Audio: soft crowd ambience only, no music.
+Vertical 9:16, 8 seconds, cinematic realistic style. Medium shot of a young Brazilian male music producer in his late 20s, short dark hair, black long-sleeve sweatshirt with sleeves down to the wrists, wearing studio headphones, sitting at his desk in a dark home studio. For the first two seconds he leans forward, tense, listening to a build-up; then, as the beat drops, he leans back, throws both hands up, closes his eyes and nods his head hard to the beat, smiling. Studio monitor speakers on the desk pump with the bass. Camera: slow push-in that makes a quick small punch-in at the moment of the drop. Lighting: purple LED glow behind him that brightens smoothly at the drop, warm amber key light on his face, soft haze; no strobe, no flashing. The computer monitor is out of frame. No text, no logos, no computer screen UI, no brand names. Audio: soft room ambience only, no music, no speech.
 ```
 
-**V4b — Pista (outro ângulo)**
+**V4b — Drop no estúdio (plano aberto)**
 ```
-Vertical 9:16, 8 seconds, cinematic realistic style. Ground-level view inside a dark club crowd, people dancing with hands in the air, silhouettes against purple and amber light beams cutting through haze. Camera: slow forward handheld move through the crowd. Anonymous people, no recognizable faces in focus. No text, no logos, no signs, no screens, no brand names, no strobe flashes. Audio: soft crowd ambience only, no music.
+Vertical 9:16, 8 seconds, cinematic realistic style. Wide shot of a dark home studio at night: the same young Brazilian male music producer, black long-sleeve sweatshirt with sleeves down to the wrists, headphones around his neck, stands up next to his desk and dances to a heavy house groove, one hand raised, body moving with the beat. Studio monitor speakers, a MIDI keyboard and acoustic panels around him. Camera: slow sideways dolly from left to right, side profile view; the computer monitor is out of frame or faces away from the camera. Lighting: purple LED strips and warm amber practical lights, light haze, smooth light, no strobe, no flashing. No text, no logos, no computer screen UI, no brand names. Audio: soft room ambience only, no music, no speech.
 ```
 
 **V5 — Reação do produtor**
@@ -124,7 +123,7 @@ Vertical 9:16, 8 seconds, cinematic realistic style. Medium shot of the same you
 2. **Trilha:** coloque o COM.wav e o SECO.wav em duas faixas de áudio e alinhe o drop dos dois. Corte e marque R0 e D no COM.wav.
 3. **Áudio do roteiro:** monte seguindo a tabela A, cortando o áudio exatamente nos tempos das linhas. Os cortes SEM/COM têm que cair no mesmo ponto do compasso.
 4. **Cenas do Veo:** silencie todas (volume 0) e escolha o trecho de 1–1,4 s com mais movimento de cada uma.
-5. **Drop:** o corte de R4 para V4 (pista) tem que cair exatamente no transiente do drop (8,0 s). Ponha a agulha no pico do kick do drop e corte ali.
+5. **Drop:** o corte de R4 para V4 (produtor no drop) tem que cair exatamente no transiente do drop (8,0 s). Ponha a agulha no pico do kick do drop e corte ali.
 6. **Zoom no clique (R2):**
    - Keyframe de escala 100% → 140% em 0,25 s, centrado no preset clicado.
    - Volte para 100% no corte seguinte.
@@ -154,7 +153,7 @@ Regra de áudio para os três: em 3,4 s o COM.wav tem que estar em **R0 + 1,2 s*
 - 2,2–3,4 V1 · "10 PRESETS PRONTOS"
 
 **Gancho 2 — "Começa pelo resultado"**
-- 0,0–1,4 V4 pista no drop + COM.wav no drop (D → D+1,4 s) · "ESSA SUBIDA É UM PLUGIN"
+- 0,0–1,4 V4 produtor explodindo no drop + COM.wav no drop (D → D+1,4 s) · "ESSA SUBIDA É UM PLUGIN"
 - 1,4–3,4 R2 clique no preset + COM.wav de R0−0,8 s em diante · "VOCAL RISER · VST3/AU"
 
 **Gancho 3 — "A/B logo de cara"**
