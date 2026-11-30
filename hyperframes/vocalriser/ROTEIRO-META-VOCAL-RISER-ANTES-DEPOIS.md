@@ -193,3 +193,12 @@ O drop (8,0–12,0 s) e o A/B SEM/COM (12,0–16,8 s) ficam SEM locução: ali o
 | 19,2 s | Quinze e noventa no Pix. Mac e Windows. Toca em Saiba mais. | ~2,6 s |
 
 Na mixagem: locução por cima, música/baixo uns 6 dB mais baixo enquanto ela fala (ducking), e volta ao volume cheio no drop.
+
+---
+
+## H) Revisão depois do material recebido (30/11)
+- Veo: todas as cenas com o produtor pedem fone e cadeira SEM marca (o V1 veio com logo de fone e de cadeira). Prompts atualizados no chat.
+- ElevenLabs: o modelo v4 ignorou as pausas e leu tudo direto (20 s). Gerar as 4 falas separadas no Multilingual v2, Speed 1,1:
+  1) 0,0 s "Seu vocal entra seco assim no drop?" · 2) 2,4 s "Esse é o Vocal Riser, um plugin que cria a subida do vocal até o drop." ·
+  3) 16,8 s "Vocal Riser by Kalox." · 4) 18,4 s "Quinze e noventa no Pix. Mac e Windows. Toca em Saiba mais."
+  ("Dez presets…" e "+20 produtores" ficam só escritos na tela.)
