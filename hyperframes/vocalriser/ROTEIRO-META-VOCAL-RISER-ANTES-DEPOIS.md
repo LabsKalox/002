@@ -176,3 +176,21 @@ Mac (VST3 e AU) e Windows (VST3). Testado no Ableton Live, FL Studio e Logic Pro
 R$ 15,90 no Pix. Mais de 20 produtores já compraram.
 Toca em Saiba mais.
 ```
+
+---
+
+## G) Locução para o ElevenLabs (opcional, com a sua voz clonada)
+
+Gere cada fala separada (fica mais fácil encaixar). Modelo: Eleven Multilingual v2 · Stability 45 · Similarity 80 · Style 15 ·
+Speaker boost ligado · Speed 1,05. Se "riser" sair errado, teste escrever "ráizer" só nessa fala.
+O drop (8,0–12,0 s) e o A/B SEM/COM (12,0–16,8 s) ficam SEM locução: ali o som do plugin é o argumento.
+
+| Entra em | Fala (texto para colar) | Cabe em |
+|---|---|---|
+| 0,0 s | Seu vocal entra seco assim no drop? | ~1,8 s |
+| 2,2 s | Esse é o Vocal Riser, um plugin que cria a subida do vocal até o drop. | ~3,4 s |
+| 5,8 s | Dez presets, e você define a subida de um a quatro compassos. | ~2,2 s |
+| 16,8 s | Vocal Riser by Kalox. Mais de vinte produtores já compraram. | ~2,4 s |
+| 19,2 s | Quinze e noventa no Pix. Mac e Windows. Toca em Saiba mais. | ~2,6 s |
+
+Na mixagem: locução por cima, música/baixo uns 6 dB mais baixo enquanto ela fala (ducking), e volta ao volume cheio no drop.
